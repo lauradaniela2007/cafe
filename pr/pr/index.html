@@ -1,0 +1,118 @@
+<!DOCTYPE html> <!-- Declaración HTML5 -->
+<html lang="es"> <!-- Idioma español -->
+
+<head>
+  <meta charset="UTF-8"> <!-- Soporta acentos y caracteres especiales -->
+  <title>Tailwind Rápido</title> <!-- Título en la pestaña del navegador -->
+  <script src="https://cdn.tailwindcss.com"></script> <!-- Importa Tailwind CSS desde CDN -->
+</head>
+
+<body class="bg-gray-100 dark:bg-gray-900 dark:text-white"> <!-- Fondo claro u oscuro según modo -->
+
+  <!-- Contenedor principal centrado y con márgenes -->
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
+
+    <!-- Título principal -->
+    <h1 class="text-3xl font-bold text-center text-blue-600 dark:text-blue-400 mb-6">Hola Tailwind</h1>
+
+    <!-- Módulo 1: Maquetación básica -->
+    <section class="mb-10">
+      <h2 class="text-2xl font-semibold mb-4">Módulo 1 – Maquetación básica</h2>
+
+      <!-- Flexbox con dos columnas -->
+      <div class="flex flex-col md:flex-row gap-4 mb-6">
+        <div class="bg-white p-4 md:w-1/2 w-full shadow-md">Columna 1 (Flex)</div>
+        <div class="bg-white p-4 md:w-1/2 w-full shadow-md">Columna 2 (Flex)</div>
+      </div>
+
+      <!-- Grid con dos columnas responsivas -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-6">
+        <div class="bg-white p-4 shadow-md">Columna 1 (Grid)</div>
+        <div class="bg-white p-4 shadow-md">Columna 2 (Grid)</div>
+      </div>
+
+      <!-- Contenido centrado vertical y horizontalmente -->
+      <div class="flex justify-center items-center h-32 bg-blue-100 mb-6">
+        <p class="text-center text-blue-700">Centrado con justify-center y items-center</p>
+      </div>
+
+      <!-- Caja que cambia de color según tamaño de pantalla -->
+      <div class="bg-red-500 sm:bg-green-500 md:bg-blue-500 lg:bg-yellow-500 p-4 text-white rounded">
+        Cambia de color según el tamaño de pantalla
+      </div>
+    </section>
+
+    <!-- Módulo 2: Componentes reutilizables -->
+    <section class="mb-10">
+      <h2 class="text-2xl font-semibold mb-4">Módulo 2 – Componentes reutilizables</h2>
+
+      <!-- Botones con diferentes estados -->
+      <div class="flex flex-wrap gap-4 mb-6">
+        <button class="bg-green-500 hover:bg-green-600 text-white px-4 py-2 rounded-lg">Hover</button>
+        <button class="bg-blue-500 active:bg-blue-700 text-white px-4 py-2 rounded-lg">Active</button>
+        <button class="bg-gray-400 text-white px-4 py-2 rounded-lg opacity-50 cursor-not-allowed" disabled>Disabled</button>
+      </div>
+
+      <!-- Tarjeta con imagen y texto -->
+      <div class="max-w-sm bg-white rounded-lg shadow-lg overflow-hidden mb-6 card-hover">
+        <img src="https://via.placeholder.com/400x200" alt="Imagen" class="w-full">
+        <div class="p-4">
+          <h3 class="text-xl font-semibold mb-2">Título de la tarjeta</h3>
+          <p class="text-gray-700 dark:text-gray-300 mb-4">Texto dentro de una tarjeta estilizada con Tailwind.</p>
+          <button class="bg-blue-500 hover:bg-blue-600 text-white px-4 py-2 rounded">Leer más</button>
+        </div>
+      </div>
+
+      <!-- Formulario simple -->
+      <form class="bg-white p-4 rounded-lg shadow-md space-y-4">
+        <input type="text" placeholder="Nombre" class="w-full border border-gray-300 rounded px-3 py-2">
+        <select class="w-full border border-gray-300 rounded px-3 py-2">
+          <option>Selecciona una opción</option>
+          <option>Opción 1</option>
+          <option>Opción 2</option>
+        </select>
+        <textarea placeholder="Mensaje" class="w-full border border-gray-300 rounded px-3 py-2 h-24"></textarea>
+        <button type="submit" class="bg-green-500 hover:bg-green-600 text-white px-4 py-2 rounded">Enviar</button>
+      </form>
+    </section>
+
+    <!-- Módulo 3: Diseño avanzado -->
+    <section class="mb-10">
+      <h2 class="text-2xl font-semibold mb-4">Módulo 3 – Diseño avanzado</h2>
+
+      <!-- Botón de menú hamburguesa (solo en móvil) -->
+      <div class="sm:hidden mb-4">
+        <button class="text-gray-800 dark:text-white p-2 rounded hover:bg-gray-200 dark:hover:bg-gray-700">
+          ☰ Menú
+        </button>
+      </div>
+
+      <!-- Caja con fondo degradado -->
+      <div class="bg-gradient-to-r from-purple-500 to-pink-500 text-white p-6 rounded-lg shadow-lg mb-6">
+        <h3 class="text-xl font-bold mb-2">Sección con gradiente</h3>
+        <p>Este bloque tiene un fondo degradado y una sombra.</p>
+      </div>
+
+      <!-- Animaciones de Tailwind -->
+      <div class="flex gap-6 flex-wrap">
+        <div class="w-16 h-16 bg-blue-500 rounded-full animate-bounce"></div>
+        <div class="w-16 h-16 bg-green-500 rounded-full animate-pulse"></div>
+      </div>
+    </section>
+
+    <!-- Módulo 4: Proyecto integrador -->
+    <section>
+      <h2 class="text-2xl font-semibold mb-4">Módulo 4 – Proyecto integrador</h2>
+      <div class="bg-white dark:bg-gray-800 rounded-lg shadow-lg p-6">
+        <h3 class="text-2xl font-bold mb-2 dark:text-white">Título del proyecto</h3>
+        <p class="text-gray-700 dark:text-gray-300 mb-4">Sección del diseño basado en Figma o Adobe XD.</p>
+        <button class="bg-purple-500 hover:bg-purple-700 text-white px-4 py-2 rounded btn-pulse">
+          Modo Oscuro Activo
+        </button>
+      </div>
+    </section>
+
+  </div> <!-- Fin contenedor principal -->
+
+</body>
+</html>
